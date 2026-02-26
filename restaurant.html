@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Delicious Bites</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Delicious Bites</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section
+    class="text-white text-center d-flex align-items-center"
+    style="height: 60vh; background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover;"
+  >
+    <div class="container">
+      <h1 class="display-4">Taste the Best Food in Town</h1>
+      <button class="btn btn-warning btn-lg mt-3">View Menu</button>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Our Menu</h2>
+
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1550547660-d9450f859349"
+            class="card-img-top"
+            alt="Burger"
+          >
+          <div class="card-body">
+            <h5 class="card-title">Burger</h5>
+            <p class="card-text">Juicy beef burger with cheese</p>
+            <p><strong>$10</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"
+            class="card-img-top"
+            alt="Pasta"
+          >
+          <div class="card-body">
+            <h5 class="card-title">Pasta</h5>
+            <p class="card-text">Creamy Italian pasta</p>
+            <p><strong>$12</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img 
+          src="https://cdn.pixabay.com/photo/2017/08/06/06/42/pizza-2589569_1280.jpg"
+            class="card-img-top"
+            alt="Pizza"
+          >
+          <div class="card-body">
+            <h5 class="card-title">Pizza</h5>
+            <p class="card-text">Wood-fired pizza</p>
+            <p><strong>$15</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section class="container my-5">
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-3">
+        <img
+          src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5"
+          class="img-fluid rounded"
+          alt="Restaurant"
+        >
+      </div>
+      <div class="col-md-6">
+        <h2>About Us</h2>
+        <p>
+          Delicious Bites is a family-owned restaurant offering freshly prepared meals
+          made with the finest ingredients. We are passionate about great food and
+          excellent service.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+
+    <form class="mx-auto" style="max-width: 500px;">
+      <input type="text" class="form-control mb-3" placeholder="Name" required>
+      <input type="email" class="form-control mb-3" placeholder="Email" required>
+      <textarea class="form-control mb-3" rows="4" placeholder="Message" required></textarea>
+      <button type="submit" class="btn btn-dark w-100">Submit</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center p-3">
+    <p class="mb-1">© 2026 Delicious Bites</p>
+    <p class="mb-0">Follow us on social media</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
